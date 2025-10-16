@@ -2,7 +2,8 @@
 Hello All!
 1. I have done a automation work that will auto create post on LinkedIn whenever I publish new stories on medium.
 2. This works basically on reading Medium RSS Feed daily and checking any new articles are published on the current day.
-3. I am using a custom static template for creation of text-post copied from my friend's LinkedIn post.
+3. I use windows, I use task scheduler to trigger the java program. Linux can use cron.
+4. I am using a custom static template for creation of text-post copied from my friend's LinkedIn post.
 
 Hello connections,
 
